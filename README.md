@@ -2,11 +2,22 @@
 
 [![CI](https://github.com/pinnamanenisahithchowdary-sketch/it-incident-change-management-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/pinnamanenisahithchowdary-sketch/it-incident-change-management-platform/actions/workflows/ci.yml)
 
-A from-scratch portfolio implementation by **Sahith Chowdary Pinnamaneni**
-(AI Software Engineer at Plaid, ex-Goldman Sachs), built to demonstrate the
-design of an internal IT operations platform: incident lifecycle management
-with SLA tracking and escalation, plus production change approvals with
-risk-based policies.
+**Product problem:** When a production service breaks, operations teams need
+the incident routed to the right owner, prioritized consistently, and
+escalated before its SLA is missed. Production changes need the same clarity:
+risk, approvals, scheduling, and rollback must be visible before deployment.
+
+**What I built:** A from-scratch portfolio implementation by
+**Sahith Chowdary Pinnamaneni** (AI Software Engineer at Plaid,
+ex-Goldman Sachs) of an internal IT operations platform covering incident
+lifecycle management, SLA tracking, automated escalation, and production
+change approvals with risk-based policies.
+
+**Impact in this implementation:** Priority is calculated from impact and
+urgency instead of being set manually, service ownership drives routing,
+SLA consumption drives escalation, and higher-risk changes require stronger
+approval and rollback planning. Technologies come last: Java, Spring Boot,
+React, TypeScript, and PostgreSQL.
 
 > **Honest scope:** This is a portfolio/demo project written from scratch.
 > It contains only invented sample data (seeded services, people, and
