@@ -1,0 +1,24 @@
+# All settings are environment-variable driven.
+# The defaults below are DEMO-ONLY values for local development.
+# Never use them outside a throwaway local environment.
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: incident-change-platform
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/incident_platform}
+    username: ${DB_USERNAME:incident_app}
+    # Demo-only default; override with DB_PASSWORD anywhere real.
+    password: ${DB_PASSWORD:incident_demo_password}
+  jpa:
+    # "update" keeps the demo easy to run; use Flyway/Liquibase + "validate"
+    # for anything beyond a local demo. See db/schema.sql for the schema.
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:update}
+    open-in-view: false
+    show-sql: ${JPA_SHOW_SQL:false}
+    properties:
+      hibernate:
+        format_sql: true

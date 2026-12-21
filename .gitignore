@@ -1,0 +1,18 @@
+# Java / Maven
+target/
+*.class
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Local env & logs
+.env
+*.log
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store

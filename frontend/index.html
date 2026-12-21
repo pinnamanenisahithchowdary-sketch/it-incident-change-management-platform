@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IT Incident &amp; Change Management</title>
+    <style>
+      body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f6f7f9; color: #1a1d21; }
+      .page { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+      .subtitle { color: #5b6470; }
+      .auth-bar, .form-row, .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+      input, select, button { font: inherit; padding: 6px 10px; border: 1px solid #c9ced6; border-radius: 6px; background: #fff; }
+      button { cursor: pointer; background: #1f4fd8; border-color: #1f4fd8; color: #fff; }
+      button:disabled { background: #9db4e8; border-color: #9db4e8; cursor: not-allowed; }
+      .error { background: #fde8e8; border: 1px solid #f3b8b8; border-radius: 6px; padding: 10px 12px; }
+      .cards { list-style: none; padding: 0; display: grid; gap: 12px; }
+      .card { background: #fff; border: 1px solid #e1e5eb; border-radius: 10px; padding: 14px 16px; }
+      .card p { margin: 6px 0; }
+      .card-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .muted { color: #5b6470; font-size: 0.9em; }
+      .badge { font-size: 0.8em; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #e8ebf0; }
+      .badge-p1, .badge-danger, .badge-risk-critical { background: #fbd5d5; color: #8a1111; }
+      .badge-p2, .badge-warn, .badge-risk-high { background: #fdeecd; color: #7a4d00; }
+      .badge-p3, .badge-risk-medium { background: #fff6c9; color: #665500; }
+      .badge-p4, .badge-ok, .badge-risk-low { background: #d9f2e2; color: #14532d; }
+      .badge-muted { background: #e8ebf0; color: #444c56; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
