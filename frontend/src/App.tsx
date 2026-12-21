@@ -129,7 +129,7 @@ export default function App() {
       <header>
         <h1>IT Incident &amp; Change Management</h1>
         <p className="subtitle">
-          Portfolio demo — sample data only. Identity below is sent as demo
+          Portfolio demo: sample data only. Identity below is sent as demo
           headers (X-User-Id / X-User-Role), not real authentication.
         </p>
         <div className="auth-bar">
@@ -255,7 +255,7 @@ export default function App() {
             onChange={(e) => setChgService(e.target.value)}
           />
           <label>
-            Impact (1–5){' '}
+            Impact (1-5){' '}
             <input
               type="number"
               min={1}
@@ -265,7 +265,7 @@ export default function App() {
             />
           </label>
           <label>
-            Complexity (1–5){' '}
+            Complexity (1-5){' '}
             <input
               type="number"
               min={1}
@@ -322,7 +322,7 @@ export default function App() {
               </p>
               {change.scheduledStart && (
                 <p className="muted">
-                  Scheduled {new Date(change.scheduledStart).toLocaleString()} –{' '}
+                  Scheduled {new Date(change.scheduledStart).toLocaleString()} to {' '}
                   {change.scheduledEnd &&
                     new Date(change.scheduledEnd).toLocaleString()}
                 </p>

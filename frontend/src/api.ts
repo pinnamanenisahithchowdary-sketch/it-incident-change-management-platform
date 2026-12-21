@@ -18,7 +18,7 @@ export interface DemoAuth {
 }
 
 /**
- * Typed API client. Identity is sent as X-User-Id / X-User-Role headers —
+ * Typed API client. Identity is sent as X-User-Id / X-User-Role headers:
  * this is the backend's documented DEMO auth, not real authentication.
  * A production client would send an OIDC access token instead.
  */

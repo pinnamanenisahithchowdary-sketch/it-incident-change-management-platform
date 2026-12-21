@@ -1,11 +1,11 @@
--- IT Incident and Change Management Platform — PostgreSQL schema.
+-- IT Incident and Change Management Platform: PostgreSQL schema.
 --
 -- Applied automatically by docker-compose on first database init
 -- (mounted into /docker-entrypoint-initdb.d/). For a local database
 -- without Docker, run it manually:
 --   psql "$DATABASE_URL" -f db/schema.sql
 --
--- The seed rows at the bottom are SAMPLE / DEMO DATA ONLY — invented
+-- The seed rows at the bottom are SAMPLE / DEMO DATA ONLY: invented
 -- services, people, and incidents. No employer data.
 
 CREATE TABLE IF NOT EXISTS incidents (

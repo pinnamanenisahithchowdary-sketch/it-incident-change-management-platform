@@ -11,7 +11,7 @@ risk-based policies.
 > **Honest scope:** This is a portfolio/demo project written from scratch.
 > It contains only invented sample data (seeded services, people, and
 > incidents) and no employer code or data. Authentication is a documented
-> header-based demo stub, not production auth — see
+> header-based demo stub, not production auth: see
 > [Limitations](#limitations--roadmap).
 
 ## Why this was published on GitHub later
@@ -28,7 +28,7 @@ no employer code or data.
 **Incidents**
 - Lifecycle: `NEW → ASSIGNED → IN_PROGRESS → RESOLVED → CLOSED`
   (with `ON_HOLD` and reopening); invalid transitions are rejected with 409.
-- **Priority calculation** from an impact × urgency matrix (P1–P4) —
+- **Priority calculation** from an impact × urgency matrix (P1-P4):
   clients never set priority directly.
 - **Service-based routing**: the affected service name maps to an owning
   team (e.g. `payments-*` → Payments Platform, `identity-*`/`auth-*` →
@@ -36,12 +36,12 @@ no employer code or data.
 - **SLA tracking**: deadline derived from priority (P1 4h, P2 8h, P3 24h,
   P4 72h); breach state computed on every read.
 - **Automated escalation**: a sweep recomputes escalation level from SLA
-  consumption — 75% consumed warns the team lead (level 1), breach pages
+  consumption: 75% consumed warns the team lead (level 1), breach pages
   the manager (level 2), 2× the window escalates to director/on-call
   (level 3).
 
 **Change requests**
-- **Risk assessment** from impact/complexity scores (1–5 each), +2 for
+- **Risk assessment** from impact/complexity scores (1-5 each), +2 for
   touching production data, +2 if not reversible → LOW / MEDIUM / HIGH /
   CRITICAL. HIGH and CRITICAL changes must include a rollback plan.
 - **Approval policies** by risk: LOW/MEDIUM need 1 approval; HIGH needs
@@ -222,7 +222,7 @@ curl -H "X-User-Id: sahith" -H "X-User-Role: AGENT" \
 
 ## Limitations / roadmap
 
-- **Demo header auth** (above) and permissive CORS — both flagged in code.
+- **Demo header auth** (above) and permissive CORS: both flagged in code.
 - Escalation is triggered via the API endpoint; wiring it to a scheduler
   (`@Scheduled`/cron) plus notifications (email/Slack/pager) is the
   natural next step.
@@ -234,6 +234,6 @@ curl -H "X-User-Id: sahith" -H "X-User-Role: AGENT" \
 - Frontend is a single-page dashboard without client-side routing or
   component tests; backend tests cover the pure priority/SLA logic.
 - Possible extensions: maintenance windows / freeze periods in scheduling,
-  per-team SLA calendars (business hours), incident–change linking
+  per-team SLA calendars (business hours), incident-change linking
   ("which change caused this incident?"), and metrics dashboards
   (MTTR, SLA attainment, change failure rate).

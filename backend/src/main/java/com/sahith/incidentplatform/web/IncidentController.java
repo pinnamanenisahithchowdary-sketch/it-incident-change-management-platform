@@ -29,7 +29,7 @@ import org.springframework.web.server.ResponseStatusException;
  * <p>DEMO AUTH: identity comes from the {@code X-User-Id} and
  * {@code X-User-Role} headers. This is intentionally simple for a local
  * portfolio demo and must be replaced with real authentication
- * (e.g. Spring Security + OIDC) before any real deployment — a client
+ * (e.g. Spring Security + OIDC) before any real deployment: a client
  * can claim any role by setting a header.
  */
 @RestController

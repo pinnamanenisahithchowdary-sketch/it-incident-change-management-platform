@@ -26,7 +26,7 @@ import org.springframework.web.bind.annotation.RestController;
 /**
  * Change-request REST API: submit, approve/reject, schedule, deploy,
  * roll back. Uses the same header-based demo auth as
- * {@link IncidentController} — replace with real authentication before
+ * {@link IncidentController}: replace with real authentication before
  * any real deployment.
  */
 @RestController

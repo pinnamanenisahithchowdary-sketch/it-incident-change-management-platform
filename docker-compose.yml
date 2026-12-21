@@ -1,5 +1,5 @@
 # Local demo stack. All credentials below are demo-only defaults for a
-# throwaway local environment — override them anywhere real.
+# throwaway local environment: override them anywhere real.
 services:
   postgres:
     image: postgres:16-alpine
