@@ -1,5 +1,7 @@
 # IT Incident and Change Management Platform
 
+[![CI](https://github.com/pinnamanenisahithchowdary-sketch/it-incident-change-management-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/pinnamanenisahithchowdary-sketch/it-incident-change-management-platform/actions/workflows/ci.yml)
+
 A from-scratch portfolio implementation by **Sahith Chowdary Pinnamaneni**
 (AI Software Engineer at Plaid, ex-Goldman Sachs), built to demonstrate the
 design of an internal IT operations platform: incident lifecycle management
